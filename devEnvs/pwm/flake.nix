@@ -15,7 +15,6 @@
         pnpm
         nodejs_26
         prisma-engines_7
-        python315
       ];
 
       shellHook = ''
