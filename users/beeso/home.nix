@@ -3,6 +3,7 @@
   pkgs, 
   username,
   agenix,
+  omp,
   ... 
 }: {
   imports = [
@@ -17,6 +18,9 @@
         ../../home/modules/gdrive.nix
         ../../home/modules/cursor.nix
         ../../home/modules/sioyek.nix
+
+        # omp bullshit
+        omp.homeManagerModules.default
   ];
 
   home = {
@@ -71,6 +75,10 @@
         init.defaultBranch = "main";
         url."git@github.com:".insteadOf = "https://github.com/";
       };
+    };
+
+    omp = {
+      enable = true;
     };
 
   };

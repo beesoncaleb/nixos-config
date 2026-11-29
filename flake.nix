@@ -19,9 +19,12 @@
       url = "github:ryantm/agenix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # oh-my-pi AI harness
+    omp.url = "github:can1357/oh-my-pi";
   };
 
-  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, agenix, ... }@inputs:
+  outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, agenix, omp, ... }@inputs:
   {
     nixosConfigurations = {
 
@@ -50,7 +53,7 @@
 
             home-manager = {
               extraSpecialArgs = { 
-                inherit username inputs nixvim agenix unstable-pkgs; 
+                inherit username inputs nixvim agenix unstable-pkgs omp;
                 host="nix-thinkpad"; 
               };
               useGlobalPkgs = true;
