@@ -47,6 +47,7 @@
       ticktick
       obsidian
       foliate
+      yubikey-manager
 
       # Install agenix cli
       agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
