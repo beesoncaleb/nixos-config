@@ -15,6 +15,24 @@
     settings = {
       tui.vimMode = true;
       github.enabled = true;
+
+      modelRoles = {
+        default = "cursor/composer-2.5:high";
+        task = "cursor/composer-2.5:medium";
+        plan = "cursor/grok-4.7:medium";
+        slow = "cursor/claude-sonnet-5.5:medium";
+        smol = "cursor/gemini-3.8-flash:low";
+        tiny = "cursor/gemini-3.8-flash:minimal";
+        commit = "cursor/gemini-3.8-flash:low";
+        vision = "cursor/gemini-3.1-pro:low";
+      };
+
+      retry = {
+        fallbackChains = {
+          default = [ "cursor/grok-4.7:medium" ];
+          plan = [ "cursor/claude-sonnet-5.5:medium" ];
+        };
+      };
     };
   };
 
