@@ -33,6 +33,11 @@
           plan = [ "cursor/claude-sonnet-5.5:medium" ];
         };
       };
+
+      symbolPreset = "nerd";
+      compose.shape = "box";
+      theme.dark = "titanium"; 
+      setupVersion = 3; # leave this here so that oh-my-pi doesn't try to run setup flow
     };
   };
 
