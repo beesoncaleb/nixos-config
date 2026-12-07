@@ -16,6 +16,7 @@
       packages = with pkgs; [
         opentofu
         awscli2
+        python316
       ];
 
       shellHook = ''
