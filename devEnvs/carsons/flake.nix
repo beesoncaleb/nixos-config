@@ -2,7 +2,7 @@
   description = "Development shell for Carson's Village EPICS project";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
   };
 
   outputs = { self, nixpkgs, ... }: let 
