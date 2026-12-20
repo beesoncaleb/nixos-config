@@ -5,7 +5,7 @@
 }: {
 
   imports = [
-    ./waybar
+    ./quickshell
     ./hyprland
     ./swww
     ../modules/hyprshot.nix

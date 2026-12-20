@@ -3,9 +3,15 @@
   pkgs,
   lib,
   ...
-}: 
+}:
 let
-  hyprlandConfig = import ./hyprland.nix;
+  hyprFiles = [
+    ./hyprland.conf
+    ./input.hypr
+    ./keybinds.hypr
+    ./windowrules.hypr
+  ];
+  hyprlandConfig = lib.concatStringsSep "\n" (map builtins.readFile hyprFiles);
 in {
 
   home.packages = with pkgs; [
@@ -19,8 +25,6 @@ in {
     package = null;
     portalPackage = null;
     extraConfig = hyprlandConfig;
-
-    # TODO: Migrate hyprland config to Lua or switch to Niri, use Hyprland legacy config for now
     configType = "hyprlang";
   };
 
