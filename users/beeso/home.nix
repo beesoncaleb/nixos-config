@@ -48,6 +48,8 @@
       obsidian
       foliate
       yubikey-manager
+      pnpm
+      nodejs_26
 
       # Install agenix cli
       agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
